@@ -45,6 +45,7 @@ I'm an **Data Analyst** fresher passionate about transforming raw data into mean
 | 🏥 **Hospital Data Analysis** | Analyze hospital data to identify patient, department and healthcare service trends | SQL • MySQL • Excel |
 | 🛒 **Zepto Data Analysis** | Analyze e-commerce product data to uncover pricing, discounts, categories and product-level insights | SQL • MySQL • Excel |
 |  **Customer Behavior Analysis** | Python, SQL, and Power BI project analyzing customer purchasing behavior, spending patterns, product preferences, discounts, subscriptions, and customer segments. | Python • SQL • Power BI |
+| 📈 **Executive Summary Profitability Dashboard** | Designed to analyze business performance through key KPIs, revenue trends, gross profit, profit margins, COGS, sales channels, country-wise revenue, and regional comparisons. | Excel • Pivot Tables • Pivot Charts • Excel Dashboard Design |
 
 > 💡 More projects coming soon as I continue building my Data Analytics portfolio.
 
