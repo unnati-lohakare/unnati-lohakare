@@ -2,7 +2,7 @@
 
 ## 👩‍💻 About Me
 
-I'm an aspiring **Data Analyst** passionate about transforming raw data into meaningful insights and actionable business decisions.
+I'm an **Data Analyst** fresher passionate about transforming raw data into meaningful insights and actionable business decisions.
 
 * 🔍 Interested in **Data Analysis & Business Intelligence**
 * 📊 Turning data into **stories, patterns, and insights**
