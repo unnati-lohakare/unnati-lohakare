@@ -41,6 +41,7 @@ I'm an **Data Analyst** fresher passionate about transforming raw data into mean
 
 | Project | Description | Tools |
 |:---|:---|:---|
+| **EduPro - Learner Demographics and Course Enrollment Behavior Analysis** | An end-to-end data analytics project exploring learner demographics and online course enrollment patterns using Python, Pandas, NumPy, and an interactive Streamlit dashboard. | • Python • Panda • NumPy • Streamlit |
 | 📈 **Music Data Analysis** | Analyze music data to uncover artist performance, song popularity, album trends and release patterns | Power BI • DAX • Power Query|
 | 🏥 **Hospital Data Analysis** | Analyze hospital data to identify patient, department and healthcare service trends | SQL • MySQL • Excel |
 | 🛒 **Zepto Data Analysis** | Analyze e-commerce product data to uncover pricing, discounts, categories and product-level insights | SQL • MySQL • Excel |
